@@ -3,211 +3,90 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Security Tools & Templates - Instant Download</title>
+    <title>Professional Security Tools - Instant Download</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6; color: #333; background: #f5f5f5; }
-        .container { max-width: 1200px; margin: 0 auto; padding: 20px; }
-        
-        /* Header */
-        .header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 60px 20px; text-align: center; }
-        .header h1 { font-size: 2.5em; margin-bottom: 15px; }
-        .header p { font-size: 1.2em; opacity: 0.95; }
-        
-        /* Products Grid */
-        .products { padding: 60px 20px; }
-        .products h2 { text-align: center; font-size: 2em; margin-bottom: 40px; color: #2d3748; }
-        .product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; }
-        
-        .product-card { background: white; border-radius: 12px; padding: 30px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); transition: transform 0.3s; }
-        .product-card:hover { transform: translateY(-5px); }
-        .product-card h3 { color: #667eea; font-size: 1.5em; margin-bottom: 15px; }
-        .product-card .price { font-size: 2em; font-weight: bold; color: #2d3748; margin: 15px 0; }
-        .product-card ul { list-style: none; margin: 20px 0; }
-        .product-card li { padding: 8px 0; border-bottom: 1px solid #eee; }
-        .product-card li:before { content: "✓ "; color: #48bb78; font-weight: bold; }
-        
-        .buy-btn { display: block; width: 100%; padding: 15px; background: #0070ba; color: white; text-align: center; text-decoration: none; border-radius: 8px; font-size: 1.1em; font-weight: bold; transition: background 0.3s; border: none; cursor: pointer; }
-        .buy-btn:hover { background: #005a94; }
-        
-        /* Features */
-        .features { background: white; padding: 60px 20px; }
-        .features h2 { text-align: center; font-size: 2em; margin-bottom: 40px; }
-        .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; max-width: 1000px; margin: 0 auto; }
-        .feature { text-align: center; padding: 20px; }
-        .feature .icon { font-size: 3em; margin-bottom: 15px; }
-        .feature h3 { margin-bottom: 10px; color: #667eea; }
-        
-        /* Footer */
-        footer { background: #2d3748; color: white; padding: 40px 20px; text-align: center; }
-        footer p { margin: 10px 0; }
-        footer a { color: #667eea; text-decoration: none; }
-        
-        /* Responsive */
-        @media (max-width: 768px) {
-            .header h1 { font-size: 1.8em; }
-            .product-grid { grid-template-columns: 1fr; }
-        }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif; line-height: 1.6; color: #333; }
+        .container { max-width: 900px; margin: 0 auto; padding: 20px; }
+        header { text-align: center; padding: 60px 20px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; }
+        h1 { font-size: 2.5em; margin-bottom: 20px; }
+        .subtitle { font-size: 1.2em; opacity: 0.9; }
+        .products { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; margin: 60px 0; }
+        .product { background: white; border-radius: 12px; padding: 30px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); transition: transform 0.3s; }
+        .product:hover { transform: translateY(-5px); box-shadow: 0 8px 12px rgba(0,0,0,0.15); }
+        .product h2 { color: #667eea; margin-bottom: 15px; }
+        .price { font-size: 2em; color: #764ba2; font-weight: bold; margin: 20px 0; }
+        .features { list-style: none; margin: 20px 0; }
+        .features li { padding: 8px 0; padding-left: 25px; position: relative; }
+        .features li:before { content: "✓"; position: absolute; left: 0; color: #667eea; font-weight: bold; }
+        .buy-btn { display: block; width: 100%; padding: 15px; background: #667eea; color: white; text-align: center; text-decoration: none; border-radius: 8px; font-weight: bold; transition: background 0.3s; }
+        .buy-btn:hover { background: #764ba2; }
+        .guarantee { text-align: center; margin: 40px 0; padding: 30px; background: #f8f9fa; border-radius: 12px; }
+        footer { text-align: center; padding: 40px; color: #666; }
     </style>
 </head>
 <body>
-    <div class="header">
+    <header>
         <div class="container">
-            <h1>🔒 Professional Security Tools & Templates</h1>
-            <p>Instant download • Lifetime updates • Money-back guarantee</p>
+            <h1>🔐 Professional Security Tools</h1>
+            <p class="subtitle">Battle-tested templates used by security professionals worldwide</p>
         </div>
-    </div>
+    </header>
 
-    <div class="products">
-        <div class="container">
-            <h2>Choose Your Security Toolkit</h2>
-            <div class="product-grid">
-                
-                <!-- Product 1: Security Report Template -->
-                <div class="product-card">
-                    <h3>📝 Security Report Template</h3>
-                    <div class="price">€29.99</div>
-                    <p>Professional penetration testing report template. Impress clients with polished, comprehensive reports.</p>
-                    <ul>
-                        <li>Executive summary template</li>
-                        <li>Technical findings format</li>
-                        <li>CVSS scoring guide</li>
-                        <li>Risk assessment matrix</li>
-                        <li>Remediation templates</li>
-                        <li>5 sample reports included</li>
-                        <li>Word & Markdown formats</li>
-                    </ul>
-                    <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
-                        <input type="hidden" name="cmd" value="_xclick">
-                        <input type="hidden" name="business" value="gilmend97@gmail.com">
-                        <input type="hidden" name="item_name" value="Security Report Template">
-                        <input type="hidden" name="amount" value="29.99">
-                        <input type="hidden" name="currency_code" value="EUR">
-                        <input type="hidden" name="no_shipping" value="1">
-                        <input type="hidden" name="return" value="https://gilmend.gumroad.com/l/xlrfit">
-                        <button type="submit" class="buy-btn">Buy Now - €29.99</button>
-                    </form>
-                </div>
+    <div class="container">
+        <div class="products">
+            <div class="product">
+                <h2>Security Report Template</h2>
+                <div class="price">€29.99</div>
+                <ul class="features">
+                    <li>Professional report structure</li>
+                    <li>Executive summary template</li>
+                    <li>Technical findings format</li>
+                    <li>Risk assessment matrix</li>
+                    <li>Remediation recommendations</li>
+                    <li>Instant PDF download</li>
+                </ul>
+                <a href="https://www.paypal.com/paypalme/gilmend/29.99" class="buy-btn">Buy Now - €29.99</a>
+            </div>
 
-                <!-- Product 2: Web Security Checklist -->
-                <div class="product-card">
-                    <h3>✅ Web Security Checklist</h3>
-                    <div class="price">€39.99</div>
-                    <p>Complete web application security checklist with 200+ professional checks. Never miss a vulnerability.</p>
-                    <ul>
-                        <li>200+ security checks</li>
-                        <li>OWASP Top 10 coverage</li>
-                        <li>Authentication & authorization</li>
-                        <li>Input validation & encoding</li>
-                        <li>API security testing</li>
-                        <li>Business logic testing</li>
-                        <li>Excel, PDF & Markdown formats</li>
-                        <li>Risk assessment framework</li>
-                    </ul>
-                    <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
-                        <input type="hidden" name="cmd" value="_xclick">
-                        <input type="hidden" name="business" value="gilmend97@gmail.com">
-                        <input type="hidden" name="item_name" value="Web Security Checklist - 200+ Checks">
-                        <input type="hidden" name="amount" value="39.99">
-                        <input type="hidden" name="currency_code" value="EUR">
-                        <input type="hidden" name="no_shipping" value="1">
-                        <input type="hidden" name="return" value="https://gilmend.gumroad.com/l/xlrfit">
-                        <button type="submit" class="buy-btn">Buy Now - €39.99</button>
-                    </form>
-                </div>
+            <div class="product">
+                <h2>Web Security Checklist</h2>
+                <div class="price">€39.99</div>
+                <ul class="features">
+                    <li>200+ security checks</li>
+                    <li>OWASP Top 10 coverage</li>
+                    <li>Automated test scripts</li>
+                    <li>Manual testing guide</li>
+                    <li>Excel & PDF formats</li>
+                    <li>Lifetime updates</li>
+                </ul>
+                <a href="https://www.paypal.com/paypalme/gilmend/39.99" class="buy-btn">Buy Now - €39.99</a>
+            </div>
 
-                <!-- Product 3: Bug Bounty Guide -->
-                <div class="product-card">
-                    <h3>🐛 Bug Bounty Hunter's Guide</h3>
-                    <div class="price">€49.99</div>
-                    <p>Complete guide to start your bug bounty career. From zero to first bounty in 30 days.</p>
-                    <ul>
-                        <li>250+ pages comprehensive guide</li>
-                        <li>Step-by-step methodology</li>
-                        <li>50+ real-world bug reports</li>
-                        <li>Tool configuration guide</li>
-                        <li>Report templates included</li>
-                        <li>Program selection guide</li>
-                        <li>Advanced techniques</li>
-                        <li>Money-back guarantee</li>
-                    </ul>
-                    <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
-                        <input type="hidden" name="cmd" value="_xclick">
-                        <input type="hidden" name="business" value="gilmend97@gmail.com">
-                        <input type="hidden" name="item_name" value="Complete Bug Bounty Hunter's Guide">
-                        <input type="hidden" name="amount" value="49.99">
-                        <input type="hidden" name="currency_code" value="EUR">
-                        <input type="hidden" name="no_shipping" value="1">
-                        <input type="hidden" name="return" value="https://gilmend.gumroad.com/l/xlrfit">
-                        <button type="submit" class="buy-btn">Buy Now - €49.99</button>
-                    </form>
-                </div>
-
-                <!-- Product 4: Complete Bundle -->
-                <div class="product-card" style="border: 3px solid #667eea;">
-                    <h3>🎁 Complete Security Bundle</h3>
-                    <div class="price" style="color: #667eea;">€99.99</div>
-                    <p><s style="color: #999;">€119.97</s> Save €19.98! Get all 3 products in one bundle.</p>
-                    <ul>
-                        <li>Security Report Template (€29.99)</li>
-                        <li>Web Security Checklist (€39.99)</li>
-                        <li>Bug Bounty Guide (€49.99)</li>
-                        <li>Bonus: Technical article (FREE)</li>
-                        <li>Bonus: Email templates (FREE)</li>
-                        <li>Bonus: Marketing package (FREE)</li>
-                        <li>Lifetime updates for all</li>
-                        <li>Priority support</li>
-                    </ul>
-                    <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
-                        <input type="hidden" name="cmd" value="_xclick">
-                        <input type="hidden" name="business" value="gilmend97@gmail.com">
-                        <input type="hidden" name="item_name" value="Complete Security Bundle (All Products)">
-                        <input type="hidden" name="amount" value="99.99">
-                        <input type="hidden" name="currency_code" value="EUR">
-                        <input type="hidden" name="no_shipping" value="1">
-                        <input type="hidden" name="return" value="https://gilmend.gumroad.com/l/xlrfit">
-                        <button type="submit" class="buy-btn" style="background: #667eea;">Buy Bundle - €99.99</button>
-                    </form>
-                </div>
-
+            <div class="product">
+                <h2>Complete Bundle</h2>
+                <div class="price">€99.99</div>
+                <ul class="features">
+                    <li>All templates included</li>
+                    <li>Bug bounty guide</li>
+                    <li>Code review checklist</li>
+                    <li>API security guide</li>
+                    <li>Priority support</li>
+                    <li>Save €69 vs individual</li>
+                </ul>
+                <a href="https://www.paypal.com/paypalme/gilmend/99.99" class="buy-btn">Buy Now - €99.99</a>
             </div>
         </div>
-    </div>
 
-    <div class="features">
-        <div class="container">
-            <h2>Why Choose Our Products?</h2>
-            <div class="feature-grid">
-                <div class="feature">
-                    <div class="icon">⚡</div>
-                    <h3>Instant Download</h3>
-                    <p>Get immediate access after payment. Start using right away.</p>
-                </div>
-                <div class="feature">
-                    <div class="icon">🔄</div>
-                    <h3>Lifetime Updates</h3>
-                    <p>Get all future updates and new versions for free.</p>
-                </div>
-                <div class="feature">
-                    <div class="icon">💬</div>
-                    <h3>Priority Support</h3>
-                    <p>Direct email support. Questions answered within 24 hours.</p>
-                </div>
-                <div class="feature">
-                    <div class="icon">💰</div>
-                    <h3>Money-Back Guarantee</h3>
-                    <p>Not satisfied? Full refund within 30 days. No questions asked.</p>
-                </div>
-            </div>
+        <div class="guarantee">
+            <h3>💯 30-Day Money-Back Guarantee</h3>
+            <p>Not satisfied? Get a full refund, no questions asked.</p>
         </div>
     </div>
 
     <footer>
-        <div class="container">
-            <p><strong>Secure Payment via PayPal</strong></p>
-            <p>Questions? Email: <a href="mailto:gilmend97@gmail.com">gilmend97@gmail.com</a></p>
-            <p style="margin-top: 20px; font-size: 0.9em; opacity: 0.8;">© 2024 Security Tools & Templates. All rights reserved.</p>
-        </div>
+        <p>© 2024 Professional Security Tools. All rights reserved.</p>
+        <p>Questions? Email: gilmend97@gmail.com</p>
     </footer>
 </body>
 </html>
